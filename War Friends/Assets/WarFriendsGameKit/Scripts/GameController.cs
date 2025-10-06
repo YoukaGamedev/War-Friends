@@ -300,10 +300,13 @@ namespace WarFriends
 			//set data on UI
 			uiGameoverRoundScore.text = score.ToString();
 			uiGameoverBestScore.text = bestScore.ToString();
+			ScoreManagerGINVO.Instance.SubmitPlayerScore(score);
 
 			//bring in the gameover panel
 			uiGameoverPanel.SetActive(true);
 			uiGameoverPanel.GetComponent<Animator>().Play("HopIn");
+
+			
 		}
 
 		/// <summary>
